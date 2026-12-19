@@ -1,3 +1,5 @@
+<img src="icons/icon128.png" width="84" height="84" alt="Moonvale 月亮谷">
+
 # Moonvale · 月亮谷
 
 为 [ChatGPT Navigator](https://chromewebstore.google.com/detail/chatgpt-navigator-jump-be/gcddjafbjlpjgbgokockefpkincjimjb) 打造的非官方 Chrome 主题。像素山谷、月亮星空和玻璃质感按钮，保留原插件的布局、快捷键和交互。

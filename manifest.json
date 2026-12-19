@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Moonvale · 月亮谷",
-  "version": "1.8.1",
+  "version": "1.8.2",
   "description": "为 ChatGPT Navigator 商店版打造的像素夜景主题，搭配玻璃质感按钮。需同时启用原插件。",
   "content_scripts": [
     {
@@ -13,5 +13,11 @@
       ],
       "run_at": "document_start"
     }
-  ]
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
 }
